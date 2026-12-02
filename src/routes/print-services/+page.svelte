@@ -13,6 +13,7 @@
 			<Picture stem={images.printing.stem} alt={images.printing.alt} width={1200} height={800} class="aspect-[3/2] w-full rounded-2xl object-cover" />
 			<Picture stem={images.passportPhoto.stem} alt={images.passportPhoto.alt} width={1200} height={800} class="aspect-[3/2] w-full rounded-2xl object-cover" />
 		</div>
-		<div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{#each list as s (s.slug)}<ServiceCard service={s} />{/each}</div>
+		<h2 class="mt-10 font-display text-2xl font-black text-slate-900">Print Services — Rate Ke Saath</h2>
+		<div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{#each list as s (s.slug)}<ServiceCard service={s} />{/each}</div>
 	</section>
 </main>

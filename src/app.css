@@ -23,8 +23,8 @@ body { font-family: var(--font-sans); color: #0f172a; background: #fff; -webkit-
 	*, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
 img { max-width: 100%; }
-/* Anchor jumps must clear the sticky header (~72px) everywhere. */
-[id] { scroll-margin-top: 88px; }
+/* Anchor jumps must clear the sticky header (~105px) everywhere. */
+[id] { scroll-margin-top: 112px; }
 /* Micro-interactions: press feedback on tappable cards/CTAs (transform only). */
 .press { transition: transform 160ms ease, box-shadow 200ms ease, background-color 200ms ease, border-color 200ms ease; }
 .press:active { transform: scale(0.97); }

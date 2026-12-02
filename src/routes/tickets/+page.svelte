@@ -9,7 +9,8 @@
 <main id="main">
 	<PageHero eyebrow="Travel & Tickets" title="Ticket Ki Tension Khatm" text="Train ka general ho ya tatkal, bus ho ya flight — sahi seat, sahi daam aur pakka print haath me." />
 	<section class="mx-auto max-w-6xl px-4 py-10">
-		<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{#each list as s (s.slug)}<ServiceCard service={s} />{/each}</div>
+		<h2 class="font-display text-2xl font-black text-slate-900">Booking Services — Rate Ke Saath</h2>
+		<div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{#each list as s (s.slug)}<ServiceCard service={s} />{/each}</div>
 		<div class="mt-10 grid gap-4 sm:grid-cols-3">
 			<p class="rounded-2xl bg-teal-50 p-5 font-medium text-slate-800"><Icon name="clock" class="mb-2 h-6 w-6 text-teal-800" /><strong class="block text-slate-900">Tatkal Salah</strong>Tatkal ke liye ek din pehle details de dein — subah bheed se pehle taiyaari ho jayegi.</p>
 			<p class="rounded-2xl bg-teal-50 p-5 font-medium text-slate-800"><Icon name="check" class="mb-2 h-6 w-6 text-teal-800" /><strong class="block text-slate-900">PNR Status Free</strong>Hamare yahan book hue ticket ka PNR status aur chart jaankari muft.</p>

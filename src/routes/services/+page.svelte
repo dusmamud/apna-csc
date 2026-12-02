@@ -20,7 +20,8 @@
 			<button type="button" class="min-h-11 rounded-full px-4 py-2 text-sm font-bold {cat === 'all' ? 'bg-teal-800 text-white' : 'bg-teal-50 text-teal-900'}" onclick={() => (cat = 'all')}>Sab</button>
 			{#each categories as c (c.slug)}<button type="button" class="min-h-11 rounded-full px-4 py-2 text-sm font-bold {cat === c.slug ? 'bg-teal-800 text-white' : 'bg-teal-50 text-teal-900'}" onclick={() => (cat = c.slug)}>{c.name}</button>{/each}
 		</div>
-		<p class="mt-6 font-semibold text-slate-700">{filtered.length} services mili</p>
+		<h2 class="mt-8 font-display text-2xl font-black text-slate-900">Services — Rate Aur Samay Ke Saath</h2>
+		<p class="mt-3 font-semibold text-slate-700">{filtered.length} services mili</p>
 		<div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
 			{#each filtered as s (s.slug)}<ServiceCard service={s} />{/each}
 		</div>
